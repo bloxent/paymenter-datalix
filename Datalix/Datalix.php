@@ -23,7 +23,7 @@ use Paymenter\Extensions\Servers\Datalix\Livewire\Machine as Page;
 #[ExtensionMeta(
     name: 'Datalix',
     description: 'Sell servers, game servers, storage and Nextcloud of Datalix under your own name.',
-    version: '0.9.0',
+    version: '0.9.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-datalix',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMCIgeT0iNDAiIHdpZHRoPSI1MiIgaGVpZ2h0PSI3NiIgcng9IjEyIiBmaWxsPSIjOEU4N0UwIi8+PHJlY3QgeD0iMjIiIHk9IjU0IiB3aWR0aD0iMjgiIGhlaWdodD0iNyIgcng9IjMuNSIgZmlsbD0iI0VBRTZGQyIvPjxyZWN0IHg9IjIyIiB5PSI2OCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNFQUU2RkMiLz48Y2lyY2xlIGN4PSIzNiIgY3k9Ijk4IiByPSI3IiBmaWxsPSIjRjJBQjYyIi8+PHJlY3QgeD0iNjgiIHk9IjY2IiB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSIxMiIgZmlsbD0iIzU3NTE5OSIvPjxyZWN0IHg9IjgwIiB5PSI4MCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiM4RTg3RTAiLz48Y2lyY2xlIGN4PSI5MyIgY3k9IjEwMSIgcj0iNS41IiBmaWxsPSIjRjJBQjYyIi8+PHBhdGggZD0iTTY2IDI2SDEwOE05NCAxMkwxMDkgMjZMOTQgNDAiIHN0cm9rZT0iI0YyQUI2MiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+',
